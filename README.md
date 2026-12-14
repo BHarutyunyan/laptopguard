@@ -13,6 +13,24 @@ Two Bash scripts that protect personal data on a Linux laptop. Built for cycle 1
 
 Each backup stores only what changed, and every snapshot restores as a complete copy.
 
+## Proof
+
+All tests use an invented note, never real data.
+
+**Restore from Google Drive** (14 December 2026): the note is deleted, then brought back from the off-site copy.
+
+![Deleted test note restored from the Google Drive repository](docs/restore-proof-gdrive.png)
+
+**Restore from the local copy** (7 November 2026):
+
+![Deleted test note restored from the local repository](docs/restore-proof.png)
+
+**n8n workflows are inside the backup:** exported to JSON, then listed in the latest snapshot.
+
+![n8n workflow export listed inside a restic snapshot](docs/n8n-backup-proof.png)
+
+**What this does not prove:** restoring one file is not the same as rebuilding a wiped laptop, which I have not tested.
+
 ## Requirements
 
 - [restic](https://restic.net)
