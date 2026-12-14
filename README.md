@@ -9,7 +9,7 @@ Two Bash scripts that protect personal data on a Linux laptop. Built for cycle 1
 | `n8n-export` | Saves every n8n workflow as a JSON file once a day, so the backup holds readable copies |
 | `anacrontab` | The daily jobs, so a day missed while the laptop was off catches up |
 | `excludes.txt` | Lists what the backup skips, such as caches and things that reinstall |
-| `docs/` | Public home page and privacy policy, which Google requires for the Drive connection; [restore proof](docs/restore-proof.png) |
+| `docs/` | Public home page and privacy policy, which Google requires for the Drive connection; restore proofs: [from the local copy](docs/restore-proof.png), [from Google Drive](docs/restore-proof-gdrive.png) |
 
 Each backup stores only what changed, and every snapshot restores as a complete copy.
 
